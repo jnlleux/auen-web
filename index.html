@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Әуен каталогы</title>
+<meta name="description" content="Қазақша іздейтін музыка каталогы: үзінді тыңдау, плейлист, рецензия және күй тарихы.">
+<meta name="theme-color" content="#F7F4FB">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Әуен каталогы">
+<meta property="og:title" content="Әуен каталогы">
+<meta property="og:description" content="Қазақша іздейтін музыка каталогы">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/180.png">
+<link rel="preload" href="fonts/onest_bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>
+try{const t=localStorage.getItem('auen.theme');if(t)document.documentElement.dataset.theme=JSON.parse(t)}catch(e){}
+</script>
+</head>
+<body>
+<a class="skip" href="#view">Мазмұнға өту</a>
+<div id="offline" class="offline" role="status" hidden>Интернет жоқ. Сақталған тізімдер көрінеді, ән ойнамайды.</div>
+<main id="view" tabindex="-1"></main>
+<div id="dock">
+  <div id="mini" hidden></div>
+  <nav id="nav" aria-label="Негізгі мәзір"></nav>
+</div>
+<section id="player" aria-label="Плеер" hidden></section>
+<dialog id="sheet"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<audio id="audio" preload="none" playsinline></audio>
+<script src="app.js"></script>
+</body>
+</html>
